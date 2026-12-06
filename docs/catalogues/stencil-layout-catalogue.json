@@ -1,0 +1,1287 @@
+{
+  "nativeVersion": "1.6.4.1",
+  "coverage": "Static audit of every item in BuiltInStencils. Mask sizes come from pinned default PNG headers and verified model UV grids. All listed IDs are in the weaversparadise namespace.",
+  "collisions": [],
+  "sharedLayouts": "No cross-item collision on the full renderer/material tuple in this set. A renderer key alone is shared across materials. Expanded lookup must still reject any competing authored tuple. The same item can require multiple tuples or share a tuple across different render contexts.",
+  "entries": [
+    {
+      "item": "weaversparadise:cap",
+      "nativeStencils": [
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "CapModel",
+      "uvRequirements": "64x64 headwear with separate cap and brim nets. Main net starts at (0,0); lower cap and brim start at (0,22) and (0,33).",
+      "textures": [
+        {
+          "renderer": "cap",
+          "material": "jeans",
+          "vanillaMaskSize": [
+            64,
+            64
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Specialized 64x64 cap and brim geometry."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:choker",
+      "nativeStencils": [
+        "half",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 2,
+      "uvModel": "ChokerModel",
+      "uvRequirements": "32x32 neckband net with a 6x2x6 cuboid at (0,0). Preserve separate projections for outer and inner regions ('pri' and 'sec').",
+      "textures": [
+        {
+          "renderer": "choker",
+          "material": "pri",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "primary"
+        },
+        {
+          "renderer": "choker",
+          "material": "sec",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "secondary"
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Two independent pri/sec texture associations."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 2
+      }
+    },
+    {
+      "item": "weaversparadise:cotton_cape",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "Cape/elytra models",
+      "uvRequirements": "64x32 cape net. Item, barrel and player cape use the same key. Elytra also resolves it but projects its geometry separately. Verify both equipped paths.",
+      "textures": [
+        {
+          "renderer": "cape",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            64,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Shared tuple needs separate cape and elytra projection qualification."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1,
+        "contexts": [
+          "paid result item",
+          "barrel preview",
+          "Curios cape",
+          "vanilla elytra over Curios cape"
+        ]
+      }
+    },
+    {
+      "item": "weaversparadise:cotton_crop_top_long_sleeved",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "crop_top_long_sleeved",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "regular"
+        },
+        {
+          "renderer": "crop_top_long_sleeved_sag",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "sagging"
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Ordinary and sagging texture associations."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 2,
+        "barrel": "Paid result item is visible. Central preview panel is blank on the accepted binary and the candidate."
+      },
+      "phaseXviii": {
+        "presentationOption": "crop_top_barrel_preview",
+        "centralPreviewVariants": [
+          "regular",
+          "sagging"
+        ]
+      }
+    },
+    {
+      "item": "weaversparadise:cotton_hoodie",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "hoodie",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "regular"
+        },
+        {
+          "renderer": "hoodie_sag",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "sagging"
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Ordinary and sagging texture associations."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 2
+      }
+    },
+    {
+      "item": "weaversparadise:hand_warmers_cotton",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "cross",
+        "paws"
+      ],
+      "sides": 2,
+      "uvModel": "HandWarmersModel/ThighHighsModel (barrel)",
+      "uvRequirements": "16x16 net for a 4x12x4 cuboid at (0,0), mirrored opposite limb. Use native garment coverage to select cutouts.",
+      "textures": [
+        {
+          "renderer": "hand_warmers",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            16,
+            16
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": true,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "right"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:hand_warmers_silk",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "cross",
+        "paws"
+      ],
+      "sides": 2,
+      "uvModel": "HandWarmersModel/ThighHighsModel (barrel)",
+      "uvRequirements": "16x16 net for a 4x12x4 cuboid at (0,0), mirrored opposite limb. Use native garment coverage to select cutouts.",
+      "textures": [
+        {
+          "renderer": "hand_warmers",
+          "material": "silk",
+          "vanillaMaskSize": [
+            16,
+            16
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": true,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "right",
+          "left"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:hand_warmers_wool",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "cross",
+        "paws"
+      ],
+      "sides": 2,
+      "uvModel": "HandWarmersModel/ThighHighsModel (barrel)",
+      "uvRequirements": "16x16 net for a 4x12x4 cuboid at (0,0), mirrored opposite limb. Use native garment coverage to select cutouts.",
+      "textures": [
+        {
+          "renderer": "hand_warmers",
+          "material": "wool",
+          "vanillaMaskSize": [
+            16,
+            16
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": true,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "left"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:long_sleeve_cotton",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "pullover",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:overalls",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "PantsModel",
+      "uvRequirements": "32x32 lower-body cuboid net. Hips origin (0,0); legs at (0,16) and (16,16). Overalls use the same PantsModel with a different registry key.",
+      "textures": [
+        {
+          "renderer": "overalls",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "legs",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:pants_cotton",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "stars",
+        "flowers",
+        "dirt"
+      ],
+      "sides": 1,
+      "uvModel": "PantsModel",
+      "uvRequirements": "32x32 lower-body cuboid net. Hips origin (0,0); legs at (0,16) and (16,16). Overalls use the same PantsModel with a different registry key.",
+      "textures": [
+        {
+          "renderer": "pants",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "legs",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:pants_jeans",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "stars",
+        "flowers",
+        "dirt"
+      ],
+      "sides": 1,
+      "uvModel": "PantsModel",
+      "uvRequirements": "32x32 lower-body cuboid net. Hips origin (0,0); legs at (0,16) and (16,16). Overalls use the same PantsModel with a different registry key.",
+      "textures": [
+        {
+          "renderer": "pants",
+          "material": "jeans",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "legs",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:pants_silk",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "stars",
+        "flowers",
+        "dirt"
+      ],
+      "sides": 1,
+      "uvModel": "PantsModel",
+      "uvRequirements": "32x32 lower-body cuboid net. Hips origin (0,0); legs at (0,16) and (16,16). Overalls use the same PantsModel with a different registry key.",
+      "textures": [
+        {
+          "renderer": "pants",
+          "material": "silk",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "legs",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:pants_wool",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "stars",
+        "flowers",
+        "dirt"
+      ],
+      "sides": 1,
+      "uvModel": "PantsModel",
+      "uvRequirements": "32x32 lower-body cuboid net. Hips origin (0,0); legs at (0,16) and (16,16). Overalls use the same PantsModel with a different registry key.",
+      "textures": [
+        {
+          "renderer": "pants",
+          "material": "wool",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "legs",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:pompon_hat",
+      "nativeStencils": [
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "PomponHatModel",
+      "uvRequirements": "64x64 headwear plus pompon. Hat origins include (0,0), (0,12) and (0,23); pompon starts at (0,34).",
+      "textures": [
+        {
+          "renderer": "pompon_hat",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            64,
+            64
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Specialized 64x64 hat and pompon geometry."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:poncho",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "poncho",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:shirt_cotton",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "shirt",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "closed"
+        },
+        {
+          "renderer": "shirt_open",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "open"
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Open and closed texture associations."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 2
+      },
+      "phaseXviii": {
+        "presentationOption": "shirt_shapes",
+        "equippedVariants": [
+          "closed",
+          "open"
+        ]
+      }
+    },
+    {
+      "item": "weaversparadise:shirt_silk",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "shirt",
+          "material": "silk",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "closed"
+        },
+        {
+          "renderer": "shirt_open",
+          "material": "silk",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "open"
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Open and closed texture associations."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 2
+      },
+      "phaseXviii": {
+        "presentationOption": "shirt_shapes",
+        "equippedVariants": [
+          "closed",
+          "open"
+        ]
+      }
+    },
+    {
+      "item": "weaversparadise:silk_cape",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "Cape/elytra models",
+      "uvRequirements": "64x32 cape net. Item, barrel and player cape use the same key. Elytra also resolves it but projects its geometry separately. Verify both equipped paths.",
+      "textures": [
+        {
+          "renderer": "cape",
+          "material": "silk",
+          "vanillaMaskSize": [
+            64,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Shared tuple needs separate cape and elytra projection qualification."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1,
+        "contexts": [
+          "paid result item",
+          "barrel preview",
+          "Curios cape",
+          "vanilla elytra over Curios cape"
+        ]
+      }
+    },
+    {
+      "item": "weaversparadise:sweater_wool",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "pullover",
+          "material": "wool",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:t_shirt",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "tops",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": true,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:tank_top",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "tops",
+          "material": "silk",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:thigh_highs_cotton",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "cross",
+        "paws"
+      ],
+      "sides": 2,
+      "uvModel": "ThighHighsModel",
+      "uvRequirements": "16x16 net for a 4x12x4 cuboid at (0,0), mirrored opposite limb. Use native garment coverage to select cutouts.",
+      "textures": [
+        {
+          "renderer": "thigh_highs",
+          "material": "cotton",
+          "vanillaMaskSize": [
+            16,
+            16
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "feet",
+        "paidSides": [
+          "right",
+          "left"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:thigh_highs_silk",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "cross",
+        "paws"
+      ],
+      "sides": 2,
+      "uvModel": "ThighHighsModel",
+      "uvRequirements": "16x16 net for a 4x12x4 cuboid at (0,0), mirrored opposite limb. Use native garment coverage to select cutouts.",
+      "textures": [
+        {
+          "renderer": "thigh_highs",
+          "material": "silk",
+          "vanillaMaskSize": [
+            16,
+            16
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "feet",
+        "paidSides": [
+          "left"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:thigh_highs_wool",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines",
+        "cross",
+        "paws"
+      ],
+      "sides": 2,
+      "uvModel": "ThighHighsModel",
+      "uvRequirements": "16x16 net for a 4x12x4 cuboid at (0,0), mirrored opposite limb. Use native garment coverage to select cutouts.",
+      "textures": [
+        {
+          "renderer": "thigh_highs",
+          "material": "wool",
+          "vanillaMaskSize": [
+            16,
+            16
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "feet",
+        "paidSides": [
+          "right"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    },
+    {
+      "item": "weaversparadise:ushanka",
+      "nativeStencils": [
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 2,
+      "uvModel": "UshankaModel",
+      "uvRequirements": "64x64 head and side flap nets. Head origins include (0,0), (0,14) and (0,26); mirrored flaps use (28,26). Preserve region-specific pri/sec coverage.",
+      "textures": [
+        {
+          "renderer": "ushanka",
+          "material": "pri",
+          "vanillaMaskSize": [
+            64,
+            64
+          ],
+          "authoringSelector": "primary"
+        },
+        {
+          "renderer": "ushanka",
+          "material": "sec",
+          "vanillaMaskSize": [
+            64,
+            64
+          ],
+          "authoringSelector": "secondary"
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Two independent pri/sec texture associations and specialized headwear geometry."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 2
+      }
+    },
+    {
+      "item": "weaversparadise:wool_cape",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "Cape/elytra models",
+      "uvRequirements": "64x32 cape net. Item, barrel and player cape use the same key. Elytra also resolves it but projects its geometry separately. Verify both equipped paths.",
+      "textures": [
+        {
+          "renderer": "cape",
+          "material": "wool",
+          "vanillaMaskSize": [
+            64,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Shared tuple needs separate cape and elytra projection qualification."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1,
+        "contexts": [
+          "paid result item",
+          "barrel preview",
+          "Curios cape",
+          "vanilla elytra over Curios cape"
+        ]
+      }
+    },
+    {
+      "item": "weaversparadise:wool_hoodie",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "hoodie",
+          "material": "wool",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "regular"
+        },
+        {
+          "renderer": "hoodie_sag",
+          "material": "wool",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": "sagging"
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": false,
+        "paidApplication": false,
+        "visibleBarrel": false,
+        "visibleEquipped": false,
+        "deferredReason": "Ordinary and sagging texture associations."
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 2
+      }
+    },
+    {
+      "item": "weaversparadise:wool_vest",
+      "nativeStencils": [
+        "half",
+        "checkers",
+        "checkers_small",
+        "vertical_lines",
+        "small_lines",
+        "big_lines"
+      ],
+      "sides": 1,
+      "uvModel": "UpperWearModel",
+      "uvRequirements": "32x32 upper-body cuboid net. Torso origin (0,0); arms at (0,16) and (16,16). Respect the garment's cutout. A shape variant needs its own pair.",
+      "textures": [
+        {
+          "renderer": "tops",
+          "material": "wool",
+          "vanillaMaskSize": [
+            32,
+            32
+          ],
+          "authoringSelector": null
+        }
+      ],
+      "phaseXivAuthoring": false,
+      "phaseXvi": {
+        "staticAudit": true,
+        "supportedAuthoring": true,
+        "paidApplication": true,
+        "visibleBarrel": true,
+        "visibleEquipped": true,
+        "equipmentSlot": "chest",
+        "paidSides": [
+          "single"
+        ]
+      },
+      "phaseXvii": {
+        "eligible": true,
+        "associationCount": 1
+      }
+    }
+  ],
+  "runtimeScope": "One stencil admits 29 distinct garments and 36 client tuple lookups. Equipped evidence covers all 36 associations across Phases XVI through XVIII with the shirt_shapes opt-in for the two open shirt tuples. The crop top central barrel panel renders both variants with its own opt-in."
+}

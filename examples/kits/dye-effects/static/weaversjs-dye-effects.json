@@ -1,0 +1,20 @@
+[
+  {
+    "id": "weavers_example:secondary/lantern_station_swatch",
+    "translation": "weavers_example.dye.lantern",
+    "icon": "minecraft:gold_nugget",
+    "swatch_color": "secondary",
+    "garment_color": "secondary",
+    "render": "entity_translucent",
+    "packed_light": "stored"
+  },
+  {
+    "id": "weavers_example:rouge",
+    "translation": "weavers_example.dye.rouge",
+    "icon": "minecraft:amethyst_shard",
+    "swatch_color": "primary",
+    "garment_color": "primary",
+    "render": "entity_translucent",
+    "packed_light": "ambient"
+  }
+]

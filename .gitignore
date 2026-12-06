@@ -1,0 +1,9 @@
+/build/
+/out/
+/dist/
+__pycache__/
+*.py[cod]
+*.jar
+*.zip
+/.idea/
+/.vscode/

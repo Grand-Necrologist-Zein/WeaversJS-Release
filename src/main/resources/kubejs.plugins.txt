@@ -1,0 +1,1 @@
+dev.kumo.weaversjs.WeaversPlugin

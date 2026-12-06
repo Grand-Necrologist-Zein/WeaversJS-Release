@@ -1,0 +1,108 @@
+{
+  "native": "weaversparadise@1.6.4.1",
+  "marker": "Plushie",
+  "verifiedItemImplementors": [
+    "PlushieItem",
+    "BlahajItem"
+  ],
+  "resources": {
+    "player": {
+      "item": "weaversparadise:player_plushie",
+      "block": "weaversparadise:player_plushie",
+      "blockEntity": "weaversparadise:plushie_be",
+      "itemClass": "PlushieItem",
+      "blockClass": "PlushieBlock",
+      "blockEntityClass": "PlushieBlockEntity",
+      "itemRenderer": "PlushieItemRenderer",
+      "placedRenderer": "PlushieBlockEntityRenderer",
+      "models": [
+        "WidePlushieModel",
+        "SlimPlushieModel"
+      ],
+      "acquisition": {
+        "modifier": "weaversparadise:player_plushie_modifier",
+        "chance": 0.05,
+        "tablePathPrefix": "chests/",
+        "namespace": "any",
+        "builtInNames": [
+          "Vortianski",
+          "Pelemeshek",
+          "Steve",
+          "Notch",
+          "Herobrine"
+        ],
+        "selection": "Independent native random source",
+        "creative": "weaversparadise:weavers_paradise_misc/contributor_plushies"
+      },
+      "rename": {
+        "token": "weaversparadise:player_plushie_rename_token",
+        "tokenClass": "PlayerPlushieRenameTokenItem",
+        "tokenLimit": 16,
+        "serializer": "weaversparadise:plushie_renaming",
+        "recipe": "weaversparadise:misc/plushie_renaming_recipe",
+        "tokenRecipe": "weaversparadise:misc/player_plushie_rename_token_recipe",
+        "owner": "PlushieRenameRecipe"
+      },
+      "itemAndEntityFields": {
+        "SkullOwner": "compound",
+        "SkullOwner.Name": "string",
+        "SkullOwner.Id": "int[4], UUID",
+        "SkullOwner.Properties": "compound keyed by property name",
+        "SkullOwner.Properties.<name>": "list of compound",
+        "SkullOwner.Properties.<name>[].Value": "string",
+        "SkullOwner.Properties.<name>[].Signature": "optional string",
+        "SkullOwner.Properties.textures[].Value": "base64 JSON, optional SKIN and model metadata",
+        "display.Name": "item-only JSON text component in a string",
+        "other item fields": "outside native block entity schema"
+      },
+      "rotation": "integer [0,15] in block state",
+      "stackLimit": 1
+    },
+    "blahaj": {
+      "item": "weaversparadise:blahaj",
+      "block": "weaversparadise:blahaj",
+      "blockEntity": "weaversparadise:blahaj_be",
+      "itemClass": "BlahajItem",
+      "baseItemClass": "DoubleSidedBlockItem",
+      "blockClass": "BlahajBlock",
+      "blockEntityClass": "BlahajBlockEntity",
+      "itemRenderer": "BlahajRenderer",
+      "placedRenderer": "BlahajBlockEntityRenderer",
+      "modelRenderer": "BlahajModelRenderer",
+      "model": "BlahajModel",
+      "creative": "weaversparadise:weavers_paradise_misc/blahaj",
+      "regionSuffixes": {
+        "left_base": "LeftOne",
+        "left_stencil": "LeftTwo",
+        "right_base": "RightOne",
+        "right_stencil": "RightTwo"
+      },
+      "nativeFields": {
+        "dyeType{suffix}": "string, default: default",
+        "lightValue{suffix}": "int 0..15, default 15",
+        "color{Pri|Sec}{Red|Green|Blue}{suffix}": "int 0..255, default 255",
+        "stensilTypeLeft": "string, default: default",
+        "stensilTypeRight": "string, default: default",
+        "quality": "int, default 0",
+        "glintColor_x": "float, default 1",
+        "glintColor_y": "float, default 0",
+        "glintColor_z": "float, default 1",
+        "additional_data": "compound, default empty",
+        "display.Name": "optional JSON component in a string",
+        "item": "placed entity compound enclosing the serialized stack",
+        "item.id": "string",
+        "item.Count": "byte, native placement stores one",
+        "item.tag": "optional compound; full item metadata",
+        "item.ForgeCaps": "optional serialized capabilities under Forge; custom capability round trips unqualified"
+      },
+      "rotation": "integer [0,15] in block state",
+      "stackLimit": 1,
+      "textureGroups": [
+        "blahaj",
+        "blahaj_sec"
+      ],
+      "textureMaterial": "default",
+      "fixedPass": "textures/clothing/blahaj_uncolored.png"
+    }
+  }
+}

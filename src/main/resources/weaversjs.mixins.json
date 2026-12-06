@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.kumo.weaversjs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "dev.kumo.weaversjs.mixin.AbilitySites",
+  "mixins": ["ArmorBoxUse", "GarmentCapacity", "SpinningCompletion", "ClothcraftingCompletion", "DyemakingPigment", "FreshBottleLight", "DyeTablePreview", "DyeTableStorage", "RetireTableNotice", "BarrelCells", "BarrelStorage", "BarrelOwnership", "RetireBarrelNotice", "VampirismHeal", "GracefulBonus", "ArrowAbilitySite", "SculkAbilitySite"],
+  "client": ["StencilTextureLookup", "DyeEffectLookup", "DyeEffectGarment", "ShirtShape", "CropBarrelPreview", "SpinnerJeiDisplay", "ClothJeiDisplay"]
+}

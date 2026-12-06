@@ -1,0 +1,21 @@
+[
+  {
+    "id": "weavers_example:tidal",
+    "translation": "weavers_example.dye.tidal",
+    "icon": "minecraft:gold_nugget",
+    "swatch_color": "ping_pong",
+    "garment_color": "ping_pong",
+    "period_ticks": 80,
+    "render": "entity_translucent",
+    "packed_light": "stored"
+  },
+  {
+    "id": "weavers_example:rouge",
+    "translation": "weavers_example.dye.rouge",
+    "icon": "minecraft:amethyst_shard",
+    "swatch_color": "primary",
+    "garment_color": "primary",
+    "render": "entity_translucent",
+    "packed_light": "ambient"
+  }
+]

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary !eol
+/LICENSE -text
+/src/main/resources/META-INF/LICENSE -text

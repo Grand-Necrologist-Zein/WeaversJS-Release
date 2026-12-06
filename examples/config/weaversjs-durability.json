@@ -1,0 +1,6 @@
+{
+  "rules": [
+    { "tag": "example:custom_durability", "base": 85, "per_grade": 7 },
+    { "item": "weaversparadise:wool_cape", "base": 120 }
+  ]
+}

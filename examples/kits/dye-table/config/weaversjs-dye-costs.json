@@ -1,0 +1,73 @@
+{
+  "pigments": [
+    {
+      "tag": "weavers_example:paid_pigments",
+      "count": 3
+    },
+    {
+      "item": "minecraft:red_dye",
+      "count": 5
+    },
+    {
+      "item": "minecraft:stick",
+      "count": 2
+    }
+  ],
+  "charges": [
+    {
+      "region": "left_base",
+      "dye": "lamp",
+      "cost": 2
+    },
+    {
+      "tag": "weavers_example:costly_garments",
+      "region": "left_base",
+      "dye": "lamp",
+      "cost": 3
+    },
+    {
+      "item": "weaversparadise:hand_warmers_cotton",
+      "region": "left_base",
+      "cost": 4
+    },
+    {
+      "tag": "weavers_example:costly_garments",
+      "region": "left_stencil",
+      "cost": 3
+    },
+    {
+      "tag": "weavers_example:costly_garments",
+      "region": "left_stencil",
+      "dye": "lamp",
+      "cost": 2
+    },
+    {
+      "region": "right_base",
+      "cost": 2
+    },
+    {
+      "region": "right_stencil",
+      "dye": "weavers_example:tidal",
+      "cost": 3
+    },
+    {
+      "item": "weaversparadise:t_shirt",
+      "region": "base",
+      "cost": 2
+    }
+  ],
+  "garments": [
+    {
+      "tag": "weavers_example:costly_garments",
+      "allow": false
+    },
+    {
+      "item": "weaversparadise:t_shirt",
+      "allow": true
+    },
+    {
+      "item": "weaversparadise:hand_warmers_cotton",
+      "allow": true
+    }
+  ]
+}

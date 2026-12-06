@@ -1,0 +1,5 @@
+WeaversJS 1.0.0-alpha.1
+The covered source is available under the Mozilla Public License 2.0.
+Obtain the corresponding source from the same distribution as this JAR.
+The companion archive is weaversjs-1.0.0-alpha.1-source.zip. Redistributors
+must provide it or tell recipients where to obtain it by reasonable means.

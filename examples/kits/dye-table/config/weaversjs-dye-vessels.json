@@ -1,0 +1,33 @@
+[
+  {
+    "role": "vessel",
+    "tag": "weavers_example:table_vessels",
+    "count": 3
+  },
+  {
+    "role": "vessel",
+    "item": "minecraft:copper_ingot",
+    "count": 2,
+    "return_item": "minecraft:copper_ingot",
+    "return_count": 1,
+    "return_nbt": "{vesselStamp:\"matched\"}",
+    "return_to": "input"
+  },
+  {
+    "role": "fresh_source",
+    "item": "minecraft:paper",
+    "count": 2,
+    "return_item": "minecraft:bowl",
+    "return_count": 2,
+    "return_nbt": "{stamp:\"paid\"}",
+    "return_to": "inventory"
+  },
+  {
+    "role": "fresh_source",
+    "tag": "weavers_example:table_sources",
+    "count": 2,
+    "return_item": "minecraft:glass_bottle",
+    "return_count": 1,
+    "return_to": "input"
+  }
+]

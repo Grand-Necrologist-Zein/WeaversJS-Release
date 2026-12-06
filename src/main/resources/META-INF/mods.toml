@@ -1,0 +1,34 @@
+# Forge loads the marker mod. The KubeJS plugin is discovered independently on both physical sides.
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MPL-2.0"
+[[mods]]
+modId="weaversjs"
+version="1.0.0-alpha.1"
+displayName="WeaversJS"
+logoFile="weaversjs-logo.png"
+description="Opt-in KubeJS authoring for Weavers Paradise recipes, quality, durability, dyes, stencils, equipment, lootboxes and completion events."
+[[dependencies.weaversjs]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.weaversjs]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.weaversjs]]
+modId="kubejs"
+mandatory=true
+versionRange="[2001.6.5-build.26]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.weaversjs]]
+modId="weaversparadise"
+mandatory=true
+versionRange="[1.6.4.1]"
+ordering="AFTER"
+side="BOTH"
