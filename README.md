@@ -1,6 +1,6 @@
 # WeaversJS
 
-![WeaversJS release banner with the project’s purple ram](branding/banner.png)
+![WeaversJS release banner with the project’s purple ram](assets/branding/banner.png)
 
 WeaversJS adds typed recipes and opt-in KubeJS authoring to [Weavers Paradise](https://www.curseforge.com/minecraft/mc-mods/weavers-paradise) on Minecraft 1.20.1. Pack authors can choose how cloth is produced, what quality means for a recipe, and how garments, dyes, decorative items and lootboxes fit their pack. WeaversJS is independently developed. Installing it leaves the native gameplay rules in charge until you author an opt-in recipe, rule or definition.
 
@@ -11,6 +11,7 @@ WeaversJS adds typed recipes and opt-in KubeJS authoring to [Weavers Paradise](h
 
 ## Contents
 
+- [In-game gallery](#in-game-gallery)
 - [Installation and compatibility](#installation-and-compatibility)
 - [Quick start](#quick-start)
 - [Spinning Jenny](#spinning-jenny)
@@ -30,6 +31,16 @@ WeaversJS adds typed recipes and opt-in KubeJS authoring to [Weavers Paradise](h
 - [Troubleshooting and recovery](#troubleshooting-and-recovery)
 - [Known limitations](#known-limitations)
 - [Attribution and licensing](#attribution-and-licensing)
+
+## In-game gallery
+
+[![Native Jenny recipe page showing three bricks and a wool spool](assets/platform/01-spinning-jenny.png)](assets/gallery/01-spinning-jenny.png)
+
+[![Authored clothcrafting tier for 100–127 points](assets/platform/02-clothcrafting-rewards.png)](assets/gallery/02-clothcrafting-rewards.png)
+
+[![Native crafting screen with a grade-five Cotton Cape tooltip](assets/platform/05-quality-crafting.png)](assets/gallery/05-quality-crafting.png)
+
+See the [full gallery](GALLERY.md) for the native and corrected JEI pair, garment durability, pigments and both phases of an animated dye.
 
 ## Installation and compatibility
 

@@ -22,4 +22,6 @@ Topics: `minecraft`, `minecraft-mod`, `forge`, `kubejs`, `weavers-paradise`, `mo
 
 You may include WeaversJS under its MPL-2.0 terms. Preserve applicable notices and make corresponding covered source available to recipients. Obtain upstream dependencies through their own authorized distribution mechanisms. Credit the integration and upstream projects without implying endorsement.
 
-Use the project owner's [400 px icon](branding/icon-400.png) and [banner](branding/banner.png) with this proposed listing. The [README](README.md) is the primary feature reference. The final repository and matching source download URLs are supplied when distribution is authorized.
+Use the project owner's [400 px icon](assets/branding/icon-400.png) and [banner](assets/branding/banner.png) with this proposed listing. The [README](README.md) is the primary feature reference. The final repository and matching source download URLs are supplied when distribution is authorized.
+
+Use the [840-pixel banner](assets/platform/banner-840.png) and [platform gallery exports](GALLERY.md) in external descriptions. Use the full-resolution PNGs for gallery uploads when the platform accepts them. Map description images to the authorized public gallery revision.
