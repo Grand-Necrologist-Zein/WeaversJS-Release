@@ -1,0 +1,2 @@
+979658c5120dbce59d7f5f998b20e074525fcfedf33083aec557f9e449c04ea4  weaversjs-1.0.0-alpha.1.jar
+eacf506a37bdb0de98ba1098001c506a5ccd26e8dd9bf79f6e7da3e60aeb8a4b  weaversjs-1.0.0-alpha.1-source.zip

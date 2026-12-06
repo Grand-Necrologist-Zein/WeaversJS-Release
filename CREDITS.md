@@ -1,6 +1,6 @@
 # Credits and notices
 
-WeaversJS is maintained by **Grand-Necrologist-Zein**. The ram icon and banner are original project artwork supplied by the project owner. The [project source license](LICENSE) covers the release's marked source files. Project branding is supplied with this package for its documented use. A separate grant to reuse the brand or imply endorsement is outside the source license.
+WeaversJS is maintained by **Grand-Necrologist-Zein**. The project owner drew the original ram icon by hand. The promotional banner is an AI-assisted composition based on that hand-drawn artwork. The [project source license](LICENSE) covers the release's marked source files. Project branding is supplied with this package for its documented use. A separate grant to reuse the brand or imply endorsement is outside the source license.
 
 ## Primary integration targets
 

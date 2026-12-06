@@ -14,4 +14,7 @@ The builder checks every classpath digest and the compiler, compiles with `--rel
 
 ## Corresponding source
 
+The proposed `v1.0.0-alpha.1` tag identifies the full publication checkout, including the gallery, current artwork credits and release notes. Its executable build inputs, `src/main/`, `dependency-pins.json` and `release_build.py`, match the reviewed source archive byte for byte. Attach the reviewed `weaversjs-1.0.0-alpha.1-source.zip` beside the reviewed JAR. The attached archive preserves the exact build-qualified snapshot and its earlier presentation text. GitHub's automatic tag archives export the full publication checkout. Use the tagged [credits](CREDITS.md) for the current artwork attribution.
+
+
 Covered source recipients can obtain `weaversjs-1.0.0-alpha.1-source.zip` alongside the JAR. The proposed source tag is `v1.0.0-alpha.1`. Any authorized listing that hosts the executable independently should link directly to its matching public source archive. Preserve that link or include the archive when redistributing the executable. The JAR carries the unmodified LICENSE in `META-INF/LICENSE` and a corresponding-source notice in `META-INF/SOURCE.txt`. The upstream classpath is outside this source distribution. [Mozilla distribution FAQ](https://www.mozilla.org/en-US/MPL/2.0/FAQ/)
